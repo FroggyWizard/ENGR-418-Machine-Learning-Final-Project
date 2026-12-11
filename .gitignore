@@ -1,0 +1,35 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# VS Code workspace settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Original traffic data - redistribution permissions unconfirmed
+data/
+
+# Generated traffic dataset
+bridge_hourly.csv
+
+# Generated results - data redistribution permissions unconfirmed
+Results/
